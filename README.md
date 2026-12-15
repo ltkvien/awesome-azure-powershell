@@ -199,3 +199,8 @@ _This project has adopted the [Microsoft Open Source Code of Conduct][CodeOfCond
 [GetAzSubscription]: https://docs.microsoft.com/en-us/powershell/module/az.accounts/get-azsubscription
 [SetAzContext]: https://docs.microsoft.com/en-us/powershell/module/az.accounts/set-azcontext
 [SendFeedback]: https://docs.microsoft.com/en-us/powershell/module/az.accounts/send-feedback
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — obfuscate Azure automation scripts before handing off to partners or MSPs.
+
